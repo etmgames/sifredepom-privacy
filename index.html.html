@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Şifre Depom - Gizlilik Politikası</title>
+<meta name="description" content="Şifre Depom uygulamasının gizlilik politikası. Hiçbir kişisel veri toplanmaz; tüm veriler yalnızca cihazınızda şifreli olarak saklanır.">
+<style>
+  :root{
+    --navy:#1a1a2e; --navy-2:#24243e; --ink:#1f2333; --muted:#5b6175;
+    --line:#e6e8ef; --soft:#f6f7fb; --accent:#4f46e5; --ok:#0f9d6b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:#fff;color:var(--ink);line-height:1.7;font-size:17px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  header{background:var(--navy);color:#fff;padding:64px 24px 72px}
+  .wrap{max-width:780px;margin:0 auto}
+  .brand{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;
+    text-transform:uppercase;color:#b9bbd6;font-weight:600}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:#34d399}
+  h1{font-size:40px;line-height:1.2;font-weight:750;margin:18px 0 14px;letter-spacing:-.02em}
+  h1 .lock{margin-right:6px}
+  .lead{color:#cfd1e6;font-size:18px;max-width:600px}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .chip{font-size:13.5px;color:#e4e5f3;background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.14);padding:6px 12px;border-radius:999px}
+  .chip b{color:#fff;font-weight:600}
+
+  main{padding:0 24px}
+  .summary{max-width:780px;margin:-36px auto 0;background:#fff;border:1px solid var(--line);
+    border-radius:16px;padding:26px 28px;box-shadow:0 12px 32px rgba(26,26,46,.08);
+    display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .sum-item{display:flex;gap:12px;align-items:flex-start}
+  .tick{flex:0 0 28px;height:28px;border-radius:8px;background:#e7f7f0;color:var(--ok);
+    display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+  .sum-item strong{display:block;font-size:15px;line-height:1.35}
+  .sum-item span{font-size:13.5px;color:var(--muted);line-height:1.45;display:block;margin-top:2px}
+
+  article{max-width:780px;margin:0 auto;padding:48px 0 32px}
+  section{padding:30px 0;border-bottom:1px solid var(--line)}
+  section:last-child{border-bottom:0}
+  .num{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+  h2{font-size:24px;line-height:1.3;margin:6px 0 12px;letter-spacing:-.01em;color:var(--navy)}
+  p{color:#3a3f52;margin-bottom:12px}
+  p:last-child{margin-bottom:0}
+  ul{list-style:none;margin:6px 0 4px}
+  li{position:relative;padding-left:26px;margin:9px 0;color:#3a3f52}
+  li::before{content:"";position:absolute;left:4px;top:.68em;width:8px;height:8px;border-radius:2px;
+    background:var(--navy);transform:rotate(45deg)}
+  li b{color:var(--ink)}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+    background:var(--soft);border:1px solid var(--line);padding:1px 6px;border-radius:6px;color:var(--navy)}
+  .highlight{background:var(--soft);border:1px solid var(--line);border-radius:12px;
+    padding:18px 20px;margin:14px 0 6px}
+  .highlight h3{font-size:17px;color:var(--navy);margin-bottom:4px}
+  .contact{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    background:var(--navy);color:#fff;border-radius:14px;padding:22px 24px;margin-top:10px}
+  .contact p{color:#cfd1e6;margin:0;font-size:15px}
+  .contact a{color:#fff;font-weight:600;font-size:18px}
+  .btn{background:#fff;color:var(--navy)!important;font-size:14.5px!important;padding:10px 16px;
+    border-radius:10px;font-weight:700}
+  .btn:hover{text-decoration:none;opacity:.9}
+
+  footer{border-top:1px solid var(--line);padding:28px 24px 40px;text-align:center;color:var(--muted);font-size:14px}
+  footer .small{font-size:12.5px;margin-top:4px;color:#8a8fa3}
+
+  @media (max-width:720px){
+    body{font-size:16px}
+    header{padding:44px 20px 60px}
+    h1{font-size:30px}
+    .lead{font-size:16.5px}
+    main{padding:0 18px}
+    .summary{grid-template-columns:1fr;padding:22px}
+    h2{font-size:21px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span>Şifre Depom</div>
+    <h1><span class="lock">🔒</span>Şifre Depom - Gizlilik Politikası</h1>
+    <p class="lead">Verileriniz yalnızca sizindir. Bu politika, Şifre Depom uygulamasının bilgilerinizi nasıl ele aldığını açık ve sade bir dille anlatır.</p>
+    <div class="meta">
+      <span class="chip">Son Güncelleme: <b>Ağustos 2026</b></span>
+      <span class="chip">Geliştirici: <b>Ercan Eriş</b></span>
+      <span class="chip">Paket Kimliği: <b>com.ercaneris.sifredepom</b></span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="summary" aria-label="Kısa özet">
+    <div class="sum-item"><div class="tick">✓</div><div><strong>Veri toplanmaz</strong><span>Hiçbir kişisel bilgi sunucuya gönderilmez.</span></div></div>
+    <div class="sum-item"><div class="tick">✓</div><div><strong>Sadece cihazda</strong><span>Şifreler cihazınızda şifreli olarak saklanır.</span></div></div>
+    <div class="sum-item"><div class="tick">✓</div><div><strong>Reklam ve takip yok</strong><span>Analitik, izleme veya üçüncü taraf SDK bulunmaz.</span></div></div>
+  </div>
+
+  <article>
+    <section id="genel-bakis">
+      <div class="num">01</div>
+      <h2>Genel Bakış</h2>
+      <p>Şifre Depom, şifrelerinizi güvenli şekilde yönetmenize yardımcı olan kişisel bir uygulamadır. Gizliliğiniz bizim için son derece önemlidir.</p>
+      <p>Bu Gizlilik Politikası, Ercan Eriş tarafından geliştirilen Şifre Depom (<code>com.ercaneris.sifredepom</code>) mobil uygulaması için geçerlidir.</p>
+    </section>
+
+    <section id="veri-toplama">
+      <div class="num">02</div>
+      <h2>Veri Toplama</h2>
+      <div class="highlight">
+        <h3>Hiçbir Veri Toplamıyoruz</h3>
+        <p>Şifre Depom; adınız, e-posta adresiniz, konumunuz veya kaydettiğiniz şifreler dahil olmak üzere hiçbir kişisel veriyi toplamaz, saklamaz veya paylaşmaz.</p>
+      </div>
+      <ul>
+        <li><b>Yalnızca cihazda saklama:</b> Uygulamaya eklediğiniz tüm şifreler ve kayıtlar yalnızca kendi cihazınızda, şifreli yerel depolama (<code>expo-secure-store</code>) kullanılarak saklanır.</li>
+        <li><b>Sunucu iletişimi yok:</b> Hiçbir veri herhangi bir sunucuya gönderilmez. Uygulama, verilerinizi işlemek için internet bağlantısına ihtiyaç duymaz.</li>
+        <li><b>Analitik ve takip yok:</b> Kullanım istatistikleri, çökme raporları veya davranış takibi yapılmaz.</li>
+        <li><b>Bulut senkronizasyonu yok:</b> Verileriniz herhangi bir bulut hizmetine yüklenmez veya eşitlenmez.</li>
+      </ul>
+      <p>Uygulamanın dışa aktarma (export) özelliğini kullanmanız halinde oluşturulan dosya yalnızca sizin seçtiğiniz konuma kaydedilir ve tamamen sizin kontrolünüzdedir.</p>
+    </section>
+
+    <section id="veri-guvenligi">
+      <div class="num">03</div>
+      <h2>Veri Güvenliği</h2>
+      <p>Verilerinizi korumak için uygulamada birden fazla güvenlik katmanı bulunur:</p>
+      <ul>
+        <li><b>PIN kodu koruması:</b> Uygulamaya erişim, yalnızca sizin belirlediğiniz PIN kodu ile mümkündür.</li>
+        <li><b>Biyometrik doğrulama:</b> Cihazınız destekliyorsa parmak izi veya yüz tanıma ile giriş yapabilirsiniz. Biyometrik verileriniz cihazın işletim sistemi tarafından yönetilir; uygulama bu verilere erişmez ve saklamaz.</li>
+        <li><b>Otomatik kilit:</b> Uygulama belirli bir süre kullanılmadığında veya arka plana alındığında otomatik olarak kilitlenir.</li>
+        <li><b>Cihaz üzerinde şifreleme:</b> Tüm kayıtlarınız, işletim sisteminin güvenli depolama altyapısı (iOS Keychain / Android Keystore) üzerinden şifrelenerek saklanır.</li>
+      </ul>
+    </section>
+
+    <section id="ucuncu-taraf">
+      <div class="num">04</div>
+      <h2>Üçüncü Taraf Hizmetler</h2>
+      <p>Şifre Depom herhangi bir üçüncü taraf hizmet kullanmaz:</p>
+      <ul>
+        <li>Uygulamada <b>reklam</b> gösterilmez.</li>
+        <li>Herhangi bir <b>takip (tracking) veya analitik SDK</b>'sı bulunmaz.</li>
+        <li>Verileriniz <b>hiçbir üçüncü tarafla</b> paylaşılmaz, satılmaz veya kiralanmaz.</li>
+      </ul>
+    </section>
+
+    <section id="veri-silme">
+      <div class="num">05</div>
+      <h2>Veri Silme</h2>
+      <p>Tüm verileriniz yalnızca cihazınızda bulunduğu için kontrol tamamen sizdedir. Uygulamayı cihazınızdan kaldırdığınızda, uygulamaya ait tüm veriler de kalıcı olarak silinir.</p>
+      <p>Verileriniz sunucularda tutulmadığından, silinen verileri bizim tarafımızdan geri getirmek mümkün değildir. Önemli kayıtlarınızı silmeden önce yedeklemenizi öneririz.</p>
+    </section>
+
+    <section id="cocuklar">
+      <div class="num">06</div>
+      <h2>Çocukların Gizliliği</h2>
+      <p>Şifre Depom, 13 yaşın altındaki çocuklara yönelik değildir. 13 yaşın altındaki çocuklardan bilerek herhangi bir kişisel bilgi toplamayız; zaten uygulama hiçbir kullanıcıdan veri toplamamaktadır.</p>
+    </section>
+
+    <section id="degisiklikler">
+      <div class="num">07</div>
+      <h2>Değişiklikler</h2>
+      <p>Bu Gizlilik Politikası zaman zaman güncellenebilir. Yapılan değişiklikler, uygulama güncellemeleri aracılığıyla size bildirilecek ve bu sayfadaki “Son Güncelleme” tarihi yenilenecektir.</p>
+    </section>
+
+    <section id="iletisim">
+      <div class="num">08</div>
+      <h2>İletişim</h2>
+      <p>Bu Gizlilik Politikası veya uygulama hakkında her türlü soru ve öneriniz için bizimle iletişime geçebilirsiniz.</p>
+      <div class="contact">
+        <div>
+          <p>Sorularınız için:</p>
+          <a href="/cdn-cgi/l/email-protection#204d52455243414e4552495360474d41494c0e434f4d"><span class="__cf_email__" data-cfemail="fc918e998e9f9d92998e958fbc9b919d9590d29f9391">[email&#160;protected]</span></a>
+        </div>
+        <a class="btn" href="/cdn-cgi/l/email-protection#cba6b9aeb9a8aaa5aeb9a2b88baca6aaa2a7e5a8a4a6f4b8bea9a1aea8bff6ee88feeef28ea2adb9aeeef9fb8faebba4a6eef9fbe6eef9fb8ca2b1a7a2a7a2a0">E-posta Gönder</a>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div>© 2026 Şifre Depom. Tüm hakları saklıdır.</div>
+  <div class="small">Geliştirici: Ercan Eriş · com.ercaneris.sifredepom</div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f0f03d0605bf45f1a3b17cf7d5e6861f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
